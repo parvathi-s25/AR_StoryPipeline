@@ -1,0 +1,4 @@
+# HTTP server dependencies
+# Install with: pip install -r requirements-server.txt
+flask>=3.0
+flask-cors>=4.0

@@ -1,0 +1,14 @@
+{
+    "scene": 1,
+    "environment": "yajna_hall",
+    "characters": [
+        {
+            "id": "vamana",
+            "animation": "walk"
+        },
+        {
+            "id": "bali",
+            "animation": "namaste"
+        }
+    ]
+}

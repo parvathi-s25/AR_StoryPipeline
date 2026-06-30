@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+*.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Generated/cache
+cache/
+output/
+*.log
+
+# Nested duplicate folder
+AR StoryTelling_pipeline/
+
+# OS
+.DS_Store
+Thumbs.db
